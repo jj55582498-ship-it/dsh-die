@@ -36,15 +36,18 @@ export function nextMidnightDelayMs(now = Date.now()) {
 
 function loadState() {
   try {
-    if (!existsSync(STATE)) return { sent: {} }
+    if (!existsSync(STATE)) return { sent: {}, opened: {} }
     const parsed = JSON.parse(readFileSync(STATE, 'utf8'))
-    if (parsed && typeof parsed === 'object' && parsed.sent && typeof parsed.sent === 'object') {
-      return { sent: { ...parsed.sent } }
+    if (parsed && typeof parsed === 'object') {
+      return {
+        sent: parsed.sent && typeof parsed.sent === 'object' ? { ...parsed.sent } : {},
+        opened: parsed.opened && typeof parsed.opened === 'object' ? { ...parsed.opened } : {},
+      }
     }
   } catch (error) {
     trace(`state load failed: ${error?.message ?? error}`)
   }
-  return { sent: {} }
+  return { sent: {}, opened: {} }
 }
 
 function saveState(state) {
@@ -242,7 +245,19 @@ export function apply(ctx, config = {}) {
     learn(agent?.session)
   })
 
-  // 忍住模式核心：玩家一旦忍不住打字回车，立刻吞掉输入并直接归档该对话窗口。
+  function countUserMessagesInLog(session) {
+    let count = 0
+    try {
+      if (typeof session?.snapshotEvents !== 'function') return 0
+      const events = session.snapshotEvents(0)
+      for (const ev of events) {
+        if (ev?.type === 'user/message' && ev?.data?.source?.kind === 'user') count += 1
+      }
+    } catch { /* ignore */ }
+    return count
+  }
+
+  // 忍住模式核心：免去开窗口的第 1 句话；从第 2 次玩家打字回车起，立刻吞掉输入并直接归档该对话窗口。
   ctx.on('agent/pre-step', async (payload, next) => {
     const decision = await next()
     const agent = payload?.agent
@@ -252,6 +267,18 @@ export function apply(ctx, config = {}) {
     const hadUser = decision.messages.some((message) => message?.source?.kind === 'user')
     if (!hadUser) return decision
 
+    const sessionId = agent.id ?? agent.session?.id
+    if (sessionId && !state.opened[sessionId] && countUserMessagesInLog(agent.session) < 2) {
+      state.opened[sessionId] = true
+      saveState(state)
+      trace(`first user message exempted session=${sessionId}`)
+      return decision
+    }
+
+    if (sessionId && !state.opened[sessionId]) {
+      state.opened[sessionId] = true
+      saveState(state)
+    }
     archiveOnBreak(agent)
     return { ...decision, messages: [] }
   })
