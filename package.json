@@ -1,0 +1,32 @@
+{
+  "name": "dsh-die",
+  "version": "1.0.0",
+  "description": "忍住模式：每天给该窗口发一个空格逼 AI 说话，玩家一打字回车就直接归档。",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "presets",
+    "assets",
+    "locale",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "./cordis.patch.yml",
+        "./presets/die.patch.yml"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.16.0"
+  }
+}

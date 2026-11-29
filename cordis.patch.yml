@@ -1,0 +1,7 @@
+# 忍住模式：宿主钩子按 preset `die` 认会话。
+- insert:
+    - id: dsh-die
+      name: dsh-die
+      config:
+        # 只认这个 preset 的会话
+        agentPreset: die
