@@ -3,6 +3,20 @@
   "version": "1.0.0",
   "description": "忍住模式：每天给该窗口发一个空格逼 AI 说话，玩家一打字回车就直接归档。",
   "license": "SEE LICENSE IN LICENSE",
+  "author": "jj55582498",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jj55582498-ship-it/dsh-die.git"
+  },
+  "homepage": "https://github.com/jj55582498-ship-it/dsh-die#readme",
+  "bugs": {
+    "url": "https://github.com/jj55582498-ship-it/dsh-die/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "die"
+  ],
   "type": "module",
   "main": "./index.js",
   "exports": {
