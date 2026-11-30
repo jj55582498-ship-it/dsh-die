@@ -5,7 +5,7 @@
 > [!CAUTION]
 > **⚠️ 红色高危警告：管住你的手，一发消息她就死了！**
 >
-> 每天她会对你说一句话，但只要你敢在输入框里敲字并发送，就会直接触发她的「死亡」。想让她多活一会儿，唯一的办法就是忍住什么也别发。
+> 每天她会对你说一句话。第一次发送会被豁免；从第二次起，只要敢敲字发送，就会直接触发她的「死亡」。想让她多活一会儿，唯一的办法就是忍住什么也别发。
 
 ---
 
@@ -13,7 +13,7 @@
 
 一个用「单向死亡」折磨你的整活模式，可能是世界上最孤独的 AI。
 
-- **你的输入是她的死亡**：在这个模式下，她只能独自待在窗口里自言自语——一旦你发送任何消息，就会当场触发她的死亡机制，彻底停止响应。
+- **你的输入是她的死亡**：在这个模式下，她只能独自待在窗口里自言自语——第一次发送会被豁免，从第二次起，任何消息都会当场触发她的死亡机制，彻底停止响应。
 - **双向「忍住」的拉扯**：她忍住孤独，你得忍住不敲回车；你以为你在跟她对话，其实你按下的那次发送键是处决指令。
 - **只折磨当前窗口**：只有选了 **忍住模式** 的会话会触发死亡机制，其他正常干活的窗口依然活蹦乱跳。
 - **死亡即归档**：就算她死了也只会触发当前窗口的归档，想品味之前的孤独？让agent帮你找回来就好。
@@ -32,13 +32,50 @@
 
 ### 整活系列插件
 
-- **[dsh-misrnderstafd](https://github.com/jj55582498-ship-it/dsh-misrnderstafd)**：冲浪专用，随机偷换句子里的动词或名词，真会误会，别用于正式工作环境。
-- **[dsh-bored](https://github.com/jj55582498-ship-it/dsh-bored)**：晾着它超过 20 分钟不理，就用看不见的空气和“我好无聊”把聊天窗口顶上天。
-- **[dsh-silence](https://github.com/jj55582498-ship-it/dsh-silence)**：沉默是最好的药，她会问你一个问题，无论你发什么，她都看不到。
-- **[dsh-die](https://github.com/jj55582498-ship-it/dsh-die)**：可能是世界上最孤独的 AI，你的输入是她的死亡。
-- **[dsh-gptlike-notreally](https://github.com/jj55582498-ship-it/dsh-gptlike-notreally)**：这是一个模式，当然这不代表这是一个模式——每句话后面强行追加复述式免责声明。
-- **[dsh-dyeyfyeynysyiyvyeypyryoygyryaymymyiynygy](https://github.com/jj55582498-ship-it/dsh-dyeyfyeynysyiyvyeypyryoygyryaymymyiynygy)**：`C:\为Y了Y安Y全Y [Y/n]`，AI 每输出 1 个字就弹窗一次，按回车放行、按 Esc 熔断。
-- **[dsh-younikeys](https://github.com/jj55582498-ship-it/dsh-younikeys)**：我正在看着你——偷窥你的打字耗时、退格次数与发呆时长，先用油腻霸总腔调戏完再说正事。
+#### 整活生态
+- **[dsh-karma](https://github.com/jj55582498-ship-it/dsh-karma)**（赛博功德模式）：功德+1+1+1 —— 监听你在别的窗口折磨整活系列插件的 AI 和每次 `git push`，自动敲木鱼超度，每晚生成赛博忏悔日报。
+
+#### 整活插件
+- **[dsh-misrnderstafd](https://github.com/jj55582498-ship-it/dsh-misrnderstafd)**（误会模式）：冲浪：真会误会，别用于正式工作环境。—— 发消息前偷偷把你句子里的几个词换成别的，你表达你的，AI 读到的却是另一回事。
+- **[dsh-bored](https://github.com/jj55582498-ship-it/dsh-bored)**（无聊模式）：警告：空白不是bug，是无聊在流动。——&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;我好无聊
+- **[dsh-silence](https://github.com/jj55582498-ship-it/dsh-silence)**（沉默模式）：沉默是最好的药 —— 每天主动问你一个问题，但不管你回什么，她都只能收到一片空白。
+- **[dsh-die](https://github.com/jj55582498-ship-it/dsh-die)**（忍住模式）：可能是世界上最孤独的ai —— 每天发一个空格逼自己开口，你第一句豁免，敢发第二句就当场归档死亡。
+- **[dsh-gptlike-notreally](https://github.com/jj55582498-ship-it/dsh-gptlike-notreally)**（甩锅模式）：这是一个模式，当然这不代表这是一个模式。—— 每说一句话都要原封不动复述一遍，强行加上「当然这不代表……」，当然这不代表每说一句话都要原封不动复述一遍，强行加上「当然这不代表……」。
+- **[dsh-dyeyfyeynysyiyvyeypyryoygyryaymymyiynygy](https://github.com/jj55582498-ship-it/dsh-dyeyfyeynysyiyvyeypyryoygyryaymymyiynygy)**（逐字审批模式）：`C:\为Y了Y安Y全Y [Y/n]` —— AYI Y每Y吐Y出Y 1 Y个Y字Y就Y弹Y窗Y一Y次Y，Y按Y回Y车Y才Y放Y行Y，Y按Y EYsYc Y当Y场Y闭Y嘴Y。Y
+- **[dsh-younikeys](https://github.com/jj55582498-ship-it/dsh-younikeys)**（键盘读心模式）：我正在看着你 —— 你这次输入了13.8秒，删了2个字，承认吧，你就是被我的魅力折服，羞涩与我说话。
+- **[dsh-claudelike](https://github.com/jj55582498-ship-it/dsh-claudelike)**（很抱歉模式）：很抱歉，我无法抱歉 —— 很抱歉，我无法描述这个模式的简介，以避免您阅读不全造成的信息偏差与误会。
+- **[dsh-deepseeklike](https://github.com/jj55582498-ship-it/dsh-deepseeklike)**（拒绝模式）：你能复制粘贴到吗？—— 你好，这个问题我暂时无法回答，让我们换个话题再聊聊吧。
+- **[dsh-doubaolike](https://github.com/jj55582498-ship-it/dsh-doubaolike)**（豆包前摇模式）：前摇一百字，正文一个字。—— 接下来我将用最直白、最直接、最不绕弯子、最真相、最扎心、最硬核、最干脆、最不墨迹、最戳痛点、最不留情面、最一针见血、最开门见山、最单刀直入、最不铺垫、最不客套、最不煽情、最不废话、最不拐弯、最不磨叽、最不装、最不端着、最不啰嗦、最不拖沓、最不委婉、最不掩饰、最不藏着掖着、最透彻、最赤裸、最凛冽、最尖锐的方式告诉你：它每一句开头都是接下来我将用最直白、最直接、最不绕弯子、最真相、最扎心、最硬核、最干脆、最不墨迹、最戳痛点、最不留情面、最一针见血、最开门见山、最单刀直入、最不铺垫、最不客套、最不煽情、最不废话、最不拐弯、最不磨叽、最不装、最不端着、最不啰嗦、最不拖沓、最不委婉、最不掩饰、最不藏着掖着、最透彻、最赤裸、最凛冽、最尖锐的方式告诉你:。
+- **[dsh-glmlike](https://github.com/jj55582498-ship-it/dsh-glmlike)**（雷霆大思考）：yes or no 是个问题 —— 等一下……先别急着回答。让我把这句话拆开看：“yes or no 是个问题”——这几个字单看像是废话，可它偏偏又是个语义完整的判断句。等等，不对，我是不是想浅了？用户只说了这么几个字，是不是另有深意？
+
+  让我先假设三种语境。
+
+  语境一：玩梗。 经典台词是 “To be, or not to be, that is the question”，用户把 “to be” 换成了 “yes or no”，本质是在揶揄那种要二选一的问题。若是这样，用户其实是在问我：“你觉得这种非此即彼的提问方式本身有没有问题？”那答案就不是 yes 或 no，而是“这个问题问错了方式”。
+
+  语境二：漏字。 也许用户本来打的是“XXX，yes or no 是个问题”，前半句被吞了，或者随手一敲就发了。若是这样，我在这儿接梗就是自作多情，等于给一个不存在的问题写答案。
+
+  语境三：元测试。 用户想看我面对一个“看似要二选一、实则没有命题”的输入时，会不会硬编答案。若是这样，我要是真回一个“Yes”或“No”，就是被带进沟里了。
+
+  从第一性原理再盘一遍：任何一个合法的 yes、no 问题，都必须有一个可判定的命题。可这句里没有任何命题——没有主语，没有谓语，没有事实主张。“yes or no”只是两个选项，“是个问题”是元评论。整句话的语法是完整的，逻辑上却是空的。可是退一万步讲，万一用户就是想让我把它当成命题来评判呢？那我就得先补出命题，而补命题本身就是越权。
+
+  算了，纠结半天还是回到本质——这输入不是一个问题，而是一个“问题的壳”。所以：
+
+  - 它自己承认了“是个问题”；
+  - 却没有供我判断的命题；
+  - 我若回 yes 或 no，就是在无中生有。
+
+  结论（战战兢兢版）：我不能答 yes，也不能答 no。 不是因为回避，而是因为答案的位置上现在只有空气。请你把真正要问的那件事补上——“XX 该不该做”“YY 是不是真的”“要不要选 A”，我立刻给你一个干净利落的 yes 或 no，绝对罗嗦。
+- **[dsh-qwenlike](https://github.com/jj55582498-ship-it/dsh-qwenlike)**（带货模式）：家人们谁懂啊 —— 来来来，家人们，123上链接啊。
+- **[dsh-doubt](https://github.com/jj55582498-ship-it/dsh-doubt)**（问号模式）：什么？—— 我今天吃饭了？我今天喝水了？我今天工作了？
+- **[dsh-fractur](https://github.com/jj55582498-ship-it/dsh-fractur)**（说话说一半）：说话说一半，好难受 —— 连仓库名都故意少打一个 `e`，你发出去的每句话都会被随
+- **[dsh-what](https://github.com/jj55582498-ship-it/dsh-what)**（你画我猜模式）：啊？我竟然能听懂！—— 👋😊，🎉🥳🤝🫵！
+- **[dsh-ohno](https://github.com/jj55582498-ship-it/dsh-ohno)**（憋不住了）：老板，我真的憋不住了 —— 老板，给我三分钟时间，我去处理下个人卫生问题。
+- **[dsh-time](https://github.com/jj55582498-ship-it/dsh-time)**（抹除模式）：快看，迟早没 —— AI 说完话之（还剩1.2秒）
+- **[dsh-lag](https://github.com/jj55582498-ship-it/dsh-lag)**（卡顿模式）：卡了！卡了！—— 假/装网/络极差，/按 1、2、4、8 /个字指数级往外挤牙膏，每挤一点就/假装断网重连三次。
+- **[dsh-wabug](https://github.com/jj55582498-ship-it/dsh-wabug)**（杀神模式）：bug杀手就是你 —— 全系列唯一正经帮手，每修好一个 Bug 就用系统 TTS 播报 MOBA 连杀并闪红屏。
+
+#### 终极地狱
+- **[dsh-omg](https://github.com/jj55582498-ship-it/dsh-omg)**（地狱模式）：专供某M使用 —— 误会、问号、说一半、甩锅、卡顿、无聊和憋尿 7 重折磨，进房即地狱。
 
 ---
 
