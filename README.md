@@ -74,6 +74,7 @@
 - **[dsh-time](https://github.com/jj55582498-ship-it/dsh-time)**（抹除模式）：快看，迟早没 —— AI 说完话之（还剩1.2秒）
 - **[dsh-lag](https://github.com/jj55582498-ship-it/dsh-lag)**（卡顿模式）：卡了！卡了！—— 假/装网/络极差，/按 1、2、4、8 /个字指数级往外挤牙膏，每挤一点就/假装断网重连三次。
 - **[dsh-wabug](https://github.com/jj55582498-ship-it/dsh-wabug)**（杀神模式）：bug杀手就是你 —— 全系列唯一正经帮手，每修好一个 Bug 就用系统 TTS 播报 MOBA 连杀并闪红屏。
+- **[dsh-brickplus](https://github.com/jj55582498-ship-it/dsh-brickplus)**（砖加模式）：1+1＜2 —— 冰镇酸辣藕片先上个足浴泡脚汤打底，酸味像艾灸一样往涌泉穴里钻，先把整个消化道防线从紧逼里撬开一道缝。
 
 #### 终极地狱
 - **[dsh-omg](https://github.com/jj55582498-ship-it/dsh-omg)**（地狱模式）：专供某M使用 —— 误会、问号、说一半、甩锅、卡顿、无聊和憋尿 7 重折磨，进房即地狱。
